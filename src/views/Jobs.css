@@ -1,0 +1,145 @@
+
+.jobs-page {
+  min-height: 100vh;
+  padding: 40px 6%;
+  background: #071a2f;
+  color: white;
+}
+
+.jobs-page h2 {
+  text-align: center;
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+
+
+.job-filters {
+  max-width: 1000px;
+  margin: 0 auto 30px;
+  display: grid;
+  grid-template-columns: 2fr 1.5fr 1fr 1fr;
+  gap: 12px;
+}
+
+.job-filters input,
+.job-filters select {
+  width: 90%;
+  padding: 15px 11px;
+  border: 1px solid #29445c;
+  border-radius: 7px;
+  background: #102b45;
+  color: white;
+  outline: none;
+
+}
+
+.job-filters input::placeholder {
+  color: #9fb2c2;
+}
+
+.job-filters input:focus,
+.job-filters select:focus {
+  border-color: #00d9ff;
+}
+
+
+
+.jobs-list {
+  max-width: 1000px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+}
+
+.jobs-list > p {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: #b8c8d6;
+}
+
+
+
+@media (max-width: 850px) {
+  .job-filters {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .jobs-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 550px) {
+  .jobs-page {
+    padding: 30px 5%;
+  }
+
+  .jobs-page h2 {
+    font-size: 25px;
+  }
+
+  .job-filters {
+    grid-template-columns: 1fr;
+  }
+
+  .jobs-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+
+
+ .job-filters {
+  max-width: 1000px;
+  margin: 0 auto 35px;
+  display: grid;
+  grid-template-columns: 2fr 1.5fr 1fr 1fr;
+  gap: 18px;
+}
+
+.job-card {
+  background: #102b45;
+  padding: 22px;
+  border-radius: 10px;
+}
+
+.job-card h3 {
+  color: #00d9ff;
+  margin-bottom: 12px;
+}
+
+.job-card p {
+  color: #b8c8d6;
+  margin: 8px 0;
+}
+
+.view-btn {
+  display: inline-block;
+  margin-top: 12px;
+  padding: 9px 17px;
+  background: #00d9ff;
+  color: #061827;
+  text-decoration: none;
+  border-radius: 7px;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.view-btn:hover {
+  opacity: 0.85;
+}
+
+@media (max-width: 850px) {
+  .job-filters {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+  }
+}
+
+@media (max-width: 550px) {
+  .job-filters {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,80 @@
+.admin-dashboard {
+    min-height: calc(100vh - 70px);
+    padding: 30px 6%;
+    background: #071a2f;
+    color: white;
+}
+
+.admin-dashboard h2 {
+    text-align: center;
+    color: #00d9ff;
+    margin-top:40px;
+    margin-bottom: 40px;
+}
+
+.admin-dashboard h3 {
+    color: #00d9ff;
+    margin: 25px 0 15px;
+    text-align: center;
+    font-size:26px;
+    margin-bottom:50px;
+}
+
+
+.users-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+
+.jobs-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+
+.applications-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+
+.admin-card {
+    background: #102b45;
+    padding: 10px 12px;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.admin-card p {
+    margin: 3px 0;
+    font-size: 13px;
+}
+
+.admin-card button {
+    padding: 7px 12px;
+    margin-top: 8px;
+    margin-right: 10px;
+    border: none;
+    border-radius: 6px;
+    background: #00d9ff;
+    color: #071a2f;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.admin-card button:hover {
+    opacity: 0.85;
+}
+
+@media (max-width: 700px) {
+
+    .users-grid,
+    .jobs-grid,
+    .applications-grid {
+        grid-template-columns: 1fr;
+    }
+}

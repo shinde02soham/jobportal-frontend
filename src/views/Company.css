@@ -1,0 +1,77 @@
+
+.company-page {
+    padding: 35px 20px;
+    background: #071a2f;
+    color: white;
+    display: flex;
+    justify-content: center;
+    box-sizing: border-box;
+    margin-top:80px;
+}
+
+.company-box {
+    width: 100%;
+    max-width: 550px;
+    padding: 28px;
+    background: #102b45;
+    border-radius: 10px;
+    box-sizing: border-box;
+}
+
+.company-box h2 {
+    margin: 0 0 22px;
+    text-align: center;
+    color: #00d9ff;
+}
+
+.company-box input {
+    width: 100%;
+    padding: 11px 13px;
+    margin-bottom: 14px;
+    box-sizing: border-box;
+    border: 1px solid #31536d;
+    border-radius: 6px;
+    background: #071a2f;
+    color: white;
+    font-size: 14px;
+}
+
+.company-box input:focus {
+    outline: none;
+    border-color: #00d9ff;
+}
+
+.company-box input::placeholder {
+    color: #8fa5b7;
+}
+
+.company-box button {
+    width: 100%;
+    padding: 11px;
+    margin-top: 5px;
+    border: none;
+    border-radius: 6px;
+    background: #00d9ff;
+    color: #071a2f;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.company-box button:hover {
+    opacity: 0.85;
+}
+
+
+
+
+
+@media (max-width: 600px) {
+    .company-page {
+        padding: 25px 15px;
+    }
+
+    .company-box {
+        padding: 22px 18px;
+    }
+}
+
