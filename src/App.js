@@ -17,7 +17,6 @@ import UserDashboard from "./views/UserDashboard";
 import Profile from "./views/Profile";
 import EmployerDashboard from "./views/EmployerDashboard";
 import Company from "./views/Company";
-import CreateJob from "./views/CreateJob";
 import EditJob from "./views/EditJob";
 import Applicants from "./views/Applicants";
 import AdminDashboard from "./views/AdminDashboard";
