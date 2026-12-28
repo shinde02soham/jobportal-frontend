@@ -6,9 +6,8 @@
   display: flex;
   justify-content: center;
   box-sizing: border-box;
-  margin-top:40px;
-  margin-bottom:40px;
-
+  margin-top: 40px;
+  margin-bottom: 40px;
 }
 
 .job-form-box {
@@ -25,6 +24,16 @@
   text-align: center;
   color: #00d9ff;
   font-size: 27px;
+}
+
+/* Form Labels */
+.job-form-box label {
+  display: block;
+  color: white;
+  font-size: 15px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  text-align: left;
 }
 
 .job-form-box input,

@@ -10,6 +10,7 @@ import Button from "../components/Button";
 
 import "./JobForm.css";
 
+
 function JobForm() {
     const { id } = useParams();
 
@@ -111,6 +112,9 @@ function JobForm() {
                     <p className="form-error">{generalError}</p>
                 )}
 
+                <div style={{ color: "white", fontSize: "16px", fontWeight: "bold", marginBottom: "8px" }}>
+                    Job Title
+                </div>
                 <Input
                     value={title}
                     onChange={(e) => setTitle(e.target.value)}
@@ -120,6 +124,7 @@ function JobForm() {
                     <p className="form-error">{errors.title[0]}</p>
                 )}
 
+                <label>Job Description</label>
                 <Textarea
                     value={description}
                     onChange={(e) => setDescription(e.target.value)}
@@ -129,6 +134,7 @@ function JobForm() {
                     <p className="form-error">{errors.description[0]}</p>
                 )}
 
+                <label>Required Skills</label>
                 <Input
                     value={skills}
                     onChange={(e) => setSkills(e.target.value)}
@@ -138,6 +144,7 @@ function JobForm() {
                     <p className="form-error">{errors.skills[0]}</p>
                 )}
 
+                <label>Minimum Salary</label>
                 <Input
                     value={salaryMin}
                     onChange={(e) => setSalaryMin(e.target.value)}
@@ -147,6 +154,7 @@ function JobForm() {
                     <p className="form-error">{errors.salaryMin[0]}</p>
                 )}
 
+                <label>Maximum Salary</label>
                 <Input
                     value={salaryMax}
                     onChange={(e) => setSalaryMax(e.target.value)}
@@ -156,6 +164,7 @@ function JobForm() {
                     <p className="form-error">{errors.salaryMax[0]}</p>
                 )}
 
+                <label>Job Location</label>
                 <Input
                     value={location}
                     onChange={(e) => setLocation(e.target.value)}
@@ -165,6 +174,7 @@ function JobForm() {
                     <p className="form-error">{errors.location[0]}</p>
                 )}
 
+                <label>Job Type</label>
                 <Select
                     value={jobType}
                     onChange={(e) => setJobType(e.target.value)}
