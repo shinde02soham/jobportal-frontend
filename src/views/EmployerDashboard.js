@@ -9,7 +9,7 @@ function EmployerDashboard() {
   useEffect(() => {
     const token = localStorage.getItem("access");
 
-    axios.get("http://JOB-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/jobs/", {
+    axios.get("https://job-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/jobs/", {
       headers: {
         Authorization: `Bearer ${token}`
       }
@@ -24,7 +24,7 @@ function EmployerDashboard() {
 
   const closeJob = (id) => {
     axios.delete(
-      `http://JOB-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/jobs/${id}/`,
+      `https://job-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/jobs/${id}/`,
       {
         headers: {
           Authorization: `Bearer ${localStorage.getItem("access")}`

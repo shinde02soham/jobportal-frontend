@@ -32,7 +32,7 @@ function Login() {
     try {
 
       const response = await axios.post(
-        "http://JOB-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/api/login/",
+        "https://job-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/api/login/",
         {
           email: email,
           password: password

@@ -9,7 +9,7 @@ function Navbar() {
 
   useEffect(() => {
     if (role) {
-      fetch("http://JOB-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/api/users/me/", {
+      fetch("https://job-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/api/users/me/", {
         headers: {
           Authorization: `Bearer ${localStorage.getItem("access")}`,
         },

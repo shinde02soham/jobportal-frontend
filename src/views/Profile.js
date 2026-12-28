@@ -12,7 +12,7 @@ function Profile() {
   const [error, setError] = useState("");
 
   useEffect(() => {
-    fetch("http://JOB-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/api/users/me/", {
+    fetch("https://job-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/api/users/me/", {
       headers: {
         Authorization: `Bearer ${localStorage.getItem("access")}`,
       },
@@ -36,7 +36,7 @@ function Profile() {
   const handleUpdate = async () => {
     try {
       const response = await fetch(
-        "http://JOB-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/api/users/me/",
+        "https://job-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/api/users/me/",
         {
           method: "PUT",
           headers: {

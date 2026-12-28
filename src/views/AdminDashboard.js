@@ -18,7 +18,7 @@ function AdminDashboard() {
         };
 
         axios.get(
-            "http://JOB-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/api/admin/users/",
+            "https://job-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/api/admin/users/",
             { headers }
         )
         .then(res => {
@@ -30,7 +30,7 @@ function AdminDashboard() {
 
 
         axios.get(
-            "http://JOB-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/api/admin/jobs/",
+            "https://job-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/api/admin/jobs/",
             { headers }
         )
         .then(res => {
@@ -42,7 +42,7 @@ function AdminDashboard() {
 
 
         axios.get(
-            "http://JOB-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/api/admin/applications/",
+            "https://job-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/api/admin/applications/",
             { headers }
         )
         .then(res => {
@@ -62,7 +62,7 @@ function AdminDashboard() {
         const enabled = !user.enabled;
 
         axios.patch(
-            `http://JOB-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/api/admin/users/${user.id}/status/`,
+            `https://job-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/api/admin/users/${user.id}/status/`,
             {
                 enabled: enabled
             },
@@ -101,7 +101,7 @@ function AdminDashboard() {
     const deactivateJob = (job) => {
 
         axios.patch(
-            `http://JOB-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/api/admin/jobs/${job.id}/status/`,
+            `https://job-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/api/admin/jobs/${job.id}/status/`,
             {
                 status: "INACTIVE"
             },
@@ -145,7 +145,7 @@ function AdminDashboard() {
         }
 
         axios.delete(
-            `http://JOB-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/api/admin/jobs/${job.id}/`,
+            `https://job-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/api/admin/jobs/${job.id}/`,
             {
                 headers: {
                     Authorization: `Bearer ${localStorage.getItem("access")}`

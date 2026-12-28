@@ -16,7 +16,7 @@ function Applicants() {
     useEffect(() => {
 
         axios.get(
-            `http://JOB-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/jobs/${jobId}/applications/`,
+            `https://job-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/jobs/${jobId}/applications/`,
             {
                 headers: {
                     Authorization: `Bearer ${localStorage.getItem("access")}`
@@ -38,7 +38,7 @@ function Applicants() {
     const updateStatus = (id, status) => {
 
         axios.patch(
-            `http://JOB-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/applications/${id}/status/`,
+            `https://job-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/applications/${id}/status/`,
             { status },
             {
                 headers: {
