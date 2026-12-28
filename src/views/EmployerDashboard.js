@@ -3,19 +3,47 @@ import { useEffect, useState } from "react";
 import axios from "axios";
 import "./EmployerDashboard.css";
 
+const API = "https://job-portal-backend-production-f1e3b79f.up.railway.app";
+
 function EmployerDashboard() {
   const [jobs, setJobs] = useState([]);
+  const [applications, setApplications] = useState({});
 
   useEffect(() => {
     const token = localStorage.getItem("access");
 
-    axios.get("https://job-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/jobs/", {
+    axios.get(`${API}/jobportal/jobs/`, {
       headers: {
         Authorization: `Bearer ${token}`
       }
     })
-      .then((response) => {
-        setJobs(response.data.results);
+      .then(async (response) => {
+        const jobList = response.data.results || response.data;
+        setJobs(jobList);
+
+        const applicationData = {};
+
+        await Promise.all(
+          jobList.map(async (job) => {
+            try {
+              const result = await axios.get(
+                `${API}/jobportal/jobs/${job.id}/applications/`,
+                {
+                  headers: {
+                    Authorization: `Bearer ${token}`
+                  }
+                }
+              );
+
+              applicationData[job.id] = result.data;
+            } catch (error) {
+              console.log("Application error:", error.response?.data);
+              applicationData[job.id] = [];
+            }
+          })
+        );
+
+        setApplications(applicationData);
       })
       .catch((error) => {
         console.log(error);
@@ -24,7 +52,7 @@ function EmployerDashboard() {
 
   const closeJob = (id) => {
     axios.delete(
-      `https://job-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/jobs/${id}/`,
+      `${API}/jobportal/jobs/${id}/`,
       {
         headers: {
           Authorization: `Bearer ${localStorage.getItem("access")}`
@@ -69,6 +97,28 @@ function EmployerDashboard() {
                 Close
               </button>
             </div>
+
+            <hr />
+
+            <h3>Applications</h3>
+
+            {applications[job.id] === undefined ? (
+              <p>Loading applications...</p>
+            ) : applications[job.id].length === 0 ? (
+              <p>No applications yet.</p>
+            ) : (
+              applications[job.id].map((app) => (
+                <div key={app.id} className="application-card">
+                  <h4>{app.applicant_name}</h4>
+                  <p>Email: {app.applicant_email}</p>
+                  <p>Status: {app.status}</p>
+                  <p>Cover Letter: {app.coverLetter}</p>
+                  <p>
+                    Applied: {new Date(app.appliedAt).toLocaleDateString()}
+                  </p>
+                </div>
+              ))
+            )}
 
           </div>
         ))}
