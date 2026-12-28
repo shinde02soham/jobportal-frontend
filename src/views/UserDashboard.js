@@ -4,7 +4,7 @@ function UserDashboard() {
   const [applications, setApplications] = useState([]);
 
   useEffect(() => {
-    fetch("http://127.0.0.1:8000/jobportal/applications/my/")
+    fetch("http://JOB-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/applications/my/")
       .then(res => res.json())
       .then(data => {
         setApplications(

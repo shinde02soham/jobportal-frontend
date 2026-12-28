@@ -26,7 +26,7 @@ function ApplyJob() {
 
     try {
       const response = await fetch(
-        `http://127.0.0.1:8000/jobportal/jobs/${jobId}/applications/`,
+        `http://JOB-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/jobs/${jobId}/applications/`,
         {
           method: "POST",
           headers: {

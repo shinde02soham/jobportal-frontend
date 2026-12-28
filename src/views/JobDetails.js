@@ -9,7 +9,7 @@ function JobDetails() {
   const [job, setJob] = useState(null);
 
   useEffect(() => {
-    fetch(`http://127.0.0.1:8000/jobportal/jobs/${id}/`)
+    fetch(`http://JOB-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/jobs/${id}/`)
       .then(res => res.json())
       .then(data => setJob(data))
       .catch(error => console.log("ERROR:", error));
@@ -33,7 +33,7 @@ function JobDetails() {
 
         {job.companyLogo && (
           <img
-            src={`http://127.0.0.1:8000${job.companyLogo}`}
+            src={`http://JOB-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP${job.companyLogo}`}
             alt={job.companyName}
             style={{
               width: "80px",

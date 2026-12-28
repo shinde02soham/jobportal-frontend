@@ -26,7 +26,7 @@ function Register() {
     try {
 
       await axios.post(
-        "http://127.0.0.1:8000/jobportal/api/",
+        "http://JOB-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/api/",
         {
           name: name,
           email: email,

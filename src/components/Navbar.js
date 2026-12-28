@@ -9,7 +9,7 @@ function Navbar() {
 
   useEffect(() => {
     if (role) {
-      fetch("http://127.0.0.1:8000/jobportal/api/users/me/", {
+      fetch("http://JOB-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/api/users/me/", {
         headers: {
           Authorization: `Bearer ${localStorage.getItem("access")}`,
         },

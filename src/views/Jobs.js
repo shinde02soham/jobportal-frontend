@@ -11,7 +11,7 @@ function Jobs() {
   const [sort, setSort] = useState("");
 
   useEffect(() => {
-    fetch("http://127.0.0.1:8000/jobportal/jobs/")
+    fetch("http://JOB-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/jobs/")
       .then(res => res.json())
       .then(data => setJobs(data.results || data))
       .catch(() => setJobs([]));

@@ -8,7 +8,7 @@ function MyApplications() {
   const [error, setError] = useState("");
 
   useEffect(() => {
-    fetch("http://127.0.0.1:8000/jobportal/applications/my/", {
+    fetch("http://JOB-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/applications/my/", {
       headers: {
         Authorization: "Bearer " + localStorage.getItem("access"),
       },

@@ -18,7 +18,7 @@ function AdminDashboard() {
         };
 
         axios.get(
-            "http://127.0.0.1:8000/jobportal/api/admin/users/",
+            "http://JOB-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/api/admin/users/",
             { headers }
         )
         .then(res => {
@@ -30,7 +30,7 @@ function AdminDashboard() {
 
 
         axios.get(
-            "http://127.0.0.1:8000/jobportal/api/admin/jobs/",
+            "http://JOB-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/api/admin/jobs/",
             { headers }
         )
         .then(res => {
@@ -42,7 +42,7 @@ function AdminDashboard() {
 
 
         axios.get(
-            "http://127.0.0.1:8000/jobportal/api/admin/applications/",
+            "http://JOB-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/api/admin/applications/",
             { headers }
         )
         .then(res => {
@@ -62,7 +62,7 @@ function AdminDashboard() {
         const enabled = !user.enabled;
 
         axios.patch(
-            `http://127.0.0.1:8000/jobportal/api/admin/users/${user.id}/status/`,
+            `http://JOB-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/api/admin/users/${user.id}/status/`,
             {
                 enabled: enabled
             },
@@ -101,7 +101,7 @@ function AdminDashboard() {
     const deactivateJob = (job) => {
 
         axios.patch(
-            `http://127.0.0.1:8000/jobportal/api/admin/jobs/${job.id}/status/`,
+            `http://JOB-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/api/admin/jobs/${job.id}/status/`,
             {
                 status: "INACTIVE"
             },
@@ -145,7 +145,7 @@ function AdminDashboard() {
         }
 
         axios.delete(
-            `http://127.0.0.1:8000/jobportal/api/admin/jobs/${job.id}/`,
+            `http://JOB-PORTAL-BACKEND-PRODUCTION-F1E3B79F.UP.RAILWAY.APP/jobportal/api/admin/jobs/${job.id}/`,
             {
                 headers: {
                     Authorization: `Bearer ${localStorage.getItem("access")}`
